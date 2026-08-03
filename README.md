@@ -62,19 +62,9 @@ Interactive Dashboard
 
 ```
 Sanitoral_Tableau/
-├── Data/
-│   ├── Donnees_Sanitoral.xlsx        # original dataset
-│   └── Donnees_Sanitoral.csv         # CSV version
-│
-├── dashboard.twb/
-│   ├── Sanitoral_Dashboard_&_worksheets_Harshitharam_&_Saiteja.twbx
-│   └── Sanitoral_clean.tfl           # Tableau Prep cleaning flow
-│
-├── images/
-│   ├── Dashboard-1.png
-│   ├── Dashboard-2.png
-│   └── Dashboard-3.png
-│
+├── Data/                 # project dataset (Excel + CSV)
+├── dashboard.twb/        # Tableau workbook (.twbx) + Tableau Prep flow (.tfl)
+├── images/               # dashboard screenshots
 └── README.md
 ```
 
@@ -82,11 +72,11 @@ Sanitoral_Tableau/
 
 ## Dashboard Preview
 
-![Dashboard Overview](images/Dashboard-1.png)
+![Dashboard Overview](images/Dashboard-1.png.png)
 
-![Cost Analysis](images/Dashboard-2.png)
+![Cost Analysis](images/Dashboard-2.png.png)
 
-![Project Timeline](images/Dashboard-3.png)
+![Project Timeline](images/Dashboard-3.png.png)
 
 ---
 
@@ -111,7 +101,7 @@ The dashboard lets stakeholders:
 git clone https://github.com/Harshitharam25/Sanitoral_Tableau.git
 ```
 
-2. Open the `.twbx` file in `dashboard.twb/` using Tableau Desktop or Tableau Public.
+2. Open the `.twbx` file in the `dashboard.twb/` folder using Tableau Desktop or Tableau Public.
 3. If prompted, reconnect the workbook to the dataset in the `Data/` folder.
 4. Explore the dashboards using the filters and visualisations.
 
