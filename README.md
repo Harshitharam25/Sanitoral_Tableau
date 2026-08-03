@@ -1,170 +1,125 @@
 # Sanitoral Project Dashboard (Tableau)
 
-## 📌 Project Overview
+## Project Overview
 
-The **Sanitoral Project Dashboard** is an interactive business intelligence solution developed using **Tableau Desktop** and **Tableau Prep Builder** as part of a final academic project. The dashboard transforms raw project management data into meaningful insights, enabling stakeholders to monitor project performance, track progress, identify cost variances, and support data-driven decision-making.
+The **Sanitoral Project Dashboard** is an interactive business-intelligence solution built with **Tableau Desktop** and **Tableau Prep Builder** as an academic group project. It transforms raw project-management data into insights that let stakeholders monitor project performance, track progress, spot cost variances, and support data-driven decisions.
 
-The project integrates multiple datasets through Tableau Prep, performs data cleaning and transformation, and presents key metrics using dynamic and interactive visualizations.
-
----
-
-## 🎯 Business Objective
-
-The primary objective of this project is to provide management with a centralized dashboard to:
-
-* Monitor project performance across different regions.
-* Compare planned and actual project costs.
-* Track project timelines and milestones.
-* Analyze project progress by phase.
-* Identify regions requiring immediate attention.
-* Support informed business and project management decisions.
+The project integrates multiple datasets through Tableau Prep, cleans and transforms them, and presents key metrics using interactive visualisations.
 
 ---
 
-## 📊 Dashboard Features
+## Business Objective
 
-The Tableau dashboard includes the following interactive visualizations:
+Provide management with a centralised dashboard to:
 
-* 📈 **KPI Dashboard** – Displays key performance indicators for a high-level overview of project performance.
-* 💰 **Planned vs. Actual Cost Analysis** – Compares planned budgets with actual project expenditures.
-* 📊 **Regional Cost Variance Analysis** – Highlights cost differences across regions.
-* 🚨 **Regional Alert Dashboard** – Identifies regions that exceed predefined performance thresholds.
-* 📅 **Project Timeline (Gantt Chart)** – Tracks project schedules, durations, and milestones.
-* 🔥 **Project Phase Heatmap** – Visualizes project activity across different phases.
-* 🌍 **Geographical Map** – Displays the geographical distribution of projects and regional performance.
-
----
-
-## 🛠️ Tools & Technologies
-
-* Tableau Desktop
-* Tableau Prep Builder
-* Microsoft Excel
-* CSV Files
-* Git & GitHub
+- Monitor project performance across regions
+- Compare planned vs. actual project costs
+- Track project timelines and milestones
+- Analyse project progress by phase
+- Identify regions requiring immediate attention
+- Support informed project-management decisions
 
 ---
 
-## 🔄 Project Workflow
+## Dashboard Features
+
+- **KPI Dashboard** — high-level overview of project performance
+- **Planned vs. Actual Cost Analysis** — budgets against actual spend
+- **Regional Cost Variance Analysis** — cost differences across regions
+- **Regional Alert Dashboard** — flags regions exceeding performance thresholds
+- **Project Timeline (Gantt Chart)** — schedules, durations, and milestones
+- **Project Phase Heatmap** — activity across project phases
+- **Geographical Map** — project distribution and regional performance
+
+---
+
+## Tools & Technologies
+
+- Tableau Desktop
+- Tableau Prep Builder
+- Microsoft Excel / CSV
+- Git & GitHub
+
+---
+
+## Workflow
 
 ```
 Raw Project Data
         ↓
-Tableau Prep Builder
-(Data Cleaning & Transformation)
+Tableau Prep Builder (cleaning & transformation)
         ↓
 Prepared Dataset
         ↓
 Tableau Desktop
         ↓
 Interactive Dashboard
-        ↓
-Business Insights
 ```
 
 ---
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```
-Sanitoral_Project_Dashboard/
-
-│
-├── Tableau/
-│   ├── Sanitoral_Dashboard_&_worksheets_Harshitharam_&_Saiteja.twbx
-│   └── Sanitoral_clean.tfl
-│
+Sanitoral_Tableau/
 ├── Data/
-│   ├── Donneģes+Sanitoral.xlsx
-│   └── Donneģes+Sanitoral.csv
+│   ├── Donnees_Sanitoral.xlsx        # original dataset
+│   └── Donnees_Sanitoral.csv         # CSV version
 │
-├── Dashboard/
-│   ├── Dashboard_Overview.png
-│   ├── Dashboard_Cost_Analysis.png
-│   ├── Dashboard_Timeline.png
+├── dashboard.twb/
+│   ├── Sanitoral_Dashboard_&_worksheets_Harshitharam_&_Saiteja.twbx
+│   └── Sanitoral_clean.tfl           # Tableau Prep cleaning flow
 │
-├── README.md
-├── LICENSE
-└── .gitignore
+├── images/
+│   ├── Dashboard-1.png
+│   ├── Dashboard-2.png
+│   └── Dashboard-3.png
+│
+└── README.md
 ```
 
 ---
 
-## 📂 Project Files
+## Dashboard Preview
 
-| File      | Description                                                     |
-| --------- | --------------------------------------------------------------- |
-| **.twbx** | Packaged Tableau workbook containing dashboards and worksheets  |
-| **.xlsx** | Original project dataset                                        |
-| **.csv**  | CSV version of the dataset                                      |
-| **.tfl**  | Tableau Prep workflow used for data cleaning and transformation |
+![Dashboard Overview](images/Dashboard-1.png)
 
----
+![Cost Analysis](images/Dashboard-2.png)
 
-## 📈 Key Business Insights
-
-The dashboard enables stakeholders to:
-
-* Monitor project performance through interactive KPIs.
-* Compare planned and actual project costs.
-* Identify cost overruns and regional performance gaps.
-* Track project timelines and completion progress.
-* Analyze project activities across different phases.
-* Visualize project distribution geographically.
-* Detect areas requiring immediate management attention.
+![Project Timeline](images/Dashboard-3.png)
 
 ---
 
-## 🎓 Key Learning Outcomes
+## Key Business Insights
 
-Through this project, the following skills were developed:
+The dashboard lets stakeholders:
 
-* Data cleaning and transformation using Tableau Prep
-* Interactive dashboard development in Tableau Desktop
-* KPI creation and performance monitoring
-* Cost variance and project analysis
-* Geographic data visualization
-* Business intelligence reporting
-* Data storytelling and dashboard design
+- Monitor project performance through interactive KPIs
+- Compare planned and actual project costs
+- Identify cost overruns and regional performance gaps
+- Track project timelines and completion progress
+- Analyse activity across project phases
+- Visualise project distribution geographically
 
 ---
 
-## 🚀 How to Use
+## How to Use
 
-1. Clone or download this repository.
+1. Clone or download this repository:
 
 ```bash
-git clone https://github.com/yourusername/Sanitoral_Project_Dashboard.git
+git clone https://github.com/Harshitharam25/Sanitoral_Tableau.git
 ```
 
-2. Open the **`.twbx`** file using Tableau Desktop or Tableau Public.
-
-3. If prompted, reconnect the workbook to the provided dataset.
-
-4. Explore the interactive dashboards using the available filters and visualizations.
+2. Open the `.twbx` file in `dashboard.twb/` using Tableau Desktop or Tableau Public.
+3. If prompted, reconnect the workbook to the dataset in the `Data/` folder.
+4. Explore the dashboards using the filters and visualisations.
 
 ---
 
-## 📷 Dashboard Preview
+## Authors
 
-Include one or more screenshots of your Tableau dashboard in this section to provide a visual overview of the project.
+- **Harshitha Ram**
+- **Chiramani Saiteja**
 
-Example:
-
-* Dashboard Overview
-* Cost Analysis Dashboard
-* Project Timeline Dashboard
-
----
-
-## 👥 Authors
-
-* **Harshitharam**
- **Chiramani Saiteja**
-
-
----
-
-## 📄 License
-
-This project was developed for educational purposes as part of the final examination for the Data Visualization and Business Intelligence course.
+Developed for the Data Visualisation & Business Intelligence course, EDC Paris Business School.
